@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CRYPTY</string>
+    <string name="default_notification_channel_id">crypty_orders_channel</string>
+    <string name="default_notification_channel_name">Commandes CRYPTY</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "CRYPTY",
+  "description": "Application Android de livraison de repas à Likasi (RDC) reliant les clients aux restaurants partenaires, avec livraison personnelle gérée par le fondateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
